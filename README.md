@@ -1,2 +1,2 @@
 - 👋 Hi, I’m Tikendra Deshmukh
-- I am currently pursuing a Bachelor of Computer Applications (BCA).
+- I am currently pursuing a Master of Computer Applications (MCA).
